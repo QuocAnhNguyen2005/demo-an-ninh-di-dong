@@ -1,0 +1,6 @@
+{
+  "name": "Twitter Location Inference Survey Demo",
+  "description": "An interactive playground and visualization demo demonstrating Twitter location inference techniques (NLP, Gazetteers, and Machine Learning) based on the surveyed paper of Oluwaseun Ajao et al.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
